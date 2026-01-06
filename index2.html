@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Code Editor</title>
+    <link rel="stylesheet" href="styles2.css">
+</head>
+<body>
+    <header class="main-header">
+        <img src="codepen-logo-png-transparent.png" alt="Code Editor Logo" class="logo">
+        <h1>Code Editor</h1>
+    </header>
+    <div class="container">
+        <div class="editor-container">
+            <div class="editor-section">
+                <div class="editor-header">HTML</div>
+                <textarea id="html-editor" class="editor" spellcheck="false"></textarea>
+            </div>
+            <div class="editor-section">
+                <div class="editor-header">CSS</div>
+                <textarea id="css-editor" class="editor" spellcheck="false"></textarea>
+            </div>
+            <div class="editor-section">
+                <div class="editor-header">JavaScript</div>
+                <textarea id="js-editor" class="editor" spellcheck="false"></textarea>
+            </div>
+        </div>
+        <div class="preview-container">
+            <div class="preview-header">Preview</div>
+            <iframe id="preview-frame"></iframe>
+        </div>
+    </div>
+    <script src="script2.js"></script>
+</body>
+</html> 
